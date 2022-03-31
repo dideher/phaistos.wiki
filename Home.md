@@ -85,6 +85,8 @@ stopsignal=TERM
 stopwaitsecs=10
 
 ```
+
+```
 root@devserver:/etc/supervisor/conf.d# cat nginx-proxy.conf 
 [program:nginx-proxy]
 command=/root/scripts/nginx-proxy-docker.sh
